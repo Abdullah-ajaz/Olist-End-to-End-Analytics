@@ -1,0 +1,10 @@
+# Dependency list inferred from the documented workflow; versions not inspected.
+# Fabric supplies Spark and may supply these packages. Pin installed versions before submission.
+pyspark
+pandas
+numpy
+scipy
+matplotlib
+statsmodels
+scikit-learn
+semantic-link
